@@ -24,6 +24,11 @@ Patch1:		ORBit2-2.14.3-ref-leaks.patch
 # bumps tolerance up from 50 to 200kb
 Patch2:		ORBit2-2.14.19_test-mem_tolerance.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	indent
 BuildRequires:	gtk-doc
 BuildRequires:	pkgconfig(glib-2.0) >= 2.0.0
