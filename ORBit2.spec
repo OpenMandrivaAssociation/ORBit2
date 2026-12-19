@@ -12,7 +12,7 @@
 Summary:	High-performance CORBA Object Request Broker
 Name:		ORBit2
 Version:	2.14.19
-Release:	22
+Release:	23
 License:	LGPLv2+
 Group:		Graphical desktop/GNOME
 Url:		https://www.gnome.org/projects/ORBit2/
